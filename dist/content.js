@@ -18,23 +18,23 @@ window.PROFILE = {
   "links": [
     {
       "label": "Google Scholar",
-      "short": "GS",
-      "url": "https://scholar.google.com/citations?user=p305PuwAAAAJ&hl=zh-CN"
+      "url": "https://scholar.google.com/citations?user=p305PuwAAAAJ&hl=zh-CN",
+      "icon": "./assets/icons/google-scholar.svg"
     },
     {
       "label": "GitHub",
-      "short": "GH",
-      "url": "https://github.com/XiaobinHong"
+      "url": "https://github.com/XiaobinHong",
+      "icon": "./assets/icons/github.svg"
     },
     {
       "label": "ORCID",
-      "short": "iD",
-      "url": "https://orcid.org/0000-0001-8019-0075"
+      "url": "https://orcid.org/0000-0001-8019-0075",
+      "icon": "./assets/icons/orcid.svg"
     },
     {
       "label": "DBLP",
-      "short": "DB",
-      "url": "https://dblp.org/pid/20/5858-2"
+      "url": "https://dblp.org/pid/20/5858-2",
+      "icon": "./assets/icons/dblp.svg"
     }
   ],
   "intro": {

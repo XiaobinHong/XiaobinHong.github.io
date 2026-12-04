@@ -30,10 +30,8 @@ nav a:hover { color:#494e52; text-decoration:none; }
 .profile-tagline { font-size:14px; line-height:1.5; margin:0 0 17px; }
 .profile-divider,.profile-label,.sidebar-jump { display:none; }
 .profile-links { display:flex; flex-direction:column; gap:8px; }
-.profile-links a { display:flex; align-items:center; gap:7px; font-size:14px; color:var(--ink); }
-.profile-links a>span:last-child { display:none; }
-.link-monogram { width:17px; height:17px; line-height:17px; font-size:9px; font-weight:700; color:#545d63; text-align:center; }
-.link-monogram.orcid { color:#78a820; font-size:13px; }
+.profile-links a { display:flex; align-items:center; gap:9px; min-height:22px; font-size:14px; color:var(--ink); }
+.profile-link-icon { display:block; width:18px; height:18px; flex:0 0 18px; object-fit:contain; }
 main { min-width:0; }
 main>section { margin:0 0 26px; }
 main>.about-section { margin-bottom:10px; }
