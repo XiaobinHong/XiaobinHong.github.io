@@ -24,7 +24,7 @@ python -m http.server 8765 --bind 127.0.0.1 --directory dist
 
 论文插图来自作者提供的材料或正式论文，保留原图内容；PDF 按正式论文页面、DOI 或 arXiv 链接提供。
 
-精选论文优先展示近五年成果，目前为 2024–2026 年的 12 篇。9 篇展示原论文 framework 或机制总览图；没有可用原图的论文使用文字条目。News 分别记录录用和正式发表进展，完整论文列表链接到 Google Scholar。
+精选论文优先展示近期及已录用成果，目前为 13 篇，其中 MemProbe 已录用至 AAAI 2027。10 篇展示原论文 framework 或机制总览图；没有可用原图的论文使用文字条目。MemProbe 暂用匿名投稿版的架构图预览，作者信息与正式论文链接待后续补全，完整投稿 PDF 未放入发布目录。News 分别记录录用和正式发表进展，完整论文列表链接到 Google Scholar。
 
 ## 发布到 GitHub Pages
 

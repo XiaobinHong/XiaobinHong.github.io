@@ -51,6 +51,13 @@ window.PROFILE = {
   },
   "news": [
     {
+      "date": "2026.12",
+      "datetime": "2026-12",
+      "paper": "MemProbe",
+      "venue": "AAAI 2027",
+      "kind": "accepted"
+    },
+    {
       "date": "2026.10",
       "datetime": "2026-10",
       "paper": "MemPoison",
@@ -147,6 +154,33 @@ window.PROFILE = {
     }
   ],
   "publications": [
+    {
+      "id": "memprobe",
+      "year": 2027,
+      "venue": "AAAI 2027",
+      "category": [
+        "llm"
+      ],
+      "title": "MemProbe: Task-Conditioned Sequential Verification of Retrieved Agent Memory",
+      "authors": [],
+      "equal": [],
+      "image": "./assets/memprobe-framework.png",
+      "dateNote": {
+        "zh": "已录用",
+        "en": "Accepted"
+      },
+      "summary": {
+        "zh": "针对检索到的智能体记忆，结合任务上下文与探测历史进行序贯验证，并自适应积累证据后决定允许或隔离。",
+        "en": "Task-conditioned sequential verification of retrieved agent memory through adaptive semantic probes and evidence accumulation."
+      },
+      "links": [
+        {
+          "label": "Preview",
+          "url": "./assets/memprobe-framework.png"
+        }
+      ],
+      "doi": null
+    },
     {
       "id": "mempoison",
       "year": 2026,
