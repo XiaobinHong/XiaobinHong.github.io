@@ -58,6 +58,14 @@ window.PROFILE = {
       "kind": "accepted"
     },
     {
+      "date": "2026.11",
+      "datetime": "2026-11",
+      "paper": "GLAS",
+      "venue": "Information Sciences",
+      "kind": "online",
+      "url": "https://doi.org/10.1016/j.ins.2026.124484"
+    },
+    {
       "date": "2026.10",
       "datetime": "2026-10",
       "paper": "MemPoison",
@@ -180,6 +188,42 @@ window.PROFILE = {
         }
       ],
       "doi": null
+    },
+    {
+      "id": "glas",
+      "year": 2026,
+      "venue": "Information Sciences",
+      "dateNote": {
+        "zh": "2026 在线发表 · 767 卷（2027），124484",
+        "en": "Online 2026 · Vol. 767 (2027), 124484"
+      },
+      "category": [
+        "graph"
+      ],
+      "title": "Joint training-time calibration and test-time adaptation for graph OOD generalization",
+      "authors": [
+        "Xiaobin Hong",
+        "Mingkai Lin",
+        "Sanglu Lu",
+        "Wenzhong Li"
+      ],
+      "equal": [],
+      "image": "./assets/glas-framework.png",
+      "summary": {
+        "zh": "结合训练阶段的潜在增强与类别校准原型，在测试时冻结编码器和原型，仅适配轻量模块以应对图分布偏移。",
+        "en": "Source-prepared lightweight adaptation with latent augmentation and calibrated class prototypes for graph OOD generalization."
+      },
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1016/j.ins.2026.124484"
+        },
+        {
+          "label": "Preview",
+          "url": "./assets/glas-framework.png"
+        }
+      ],
+      "doi": "10.1016/j.ins.2026.124484"
     },
     {
       "id": "mempoison",
