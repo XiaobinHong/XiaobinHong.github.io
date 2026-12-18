@@ -53,6 +53,14 @@ window.PROFILE = {
     {
       "date": "2026.12",
       "datetime": "2026-12",
+      "paper": "SGM-CCA",
+      "venue": "International Journal of Molecular Medicine",
+      "kind": "accepted",
+      "url": "./assets/sgm-cca-framework.png"
+    },
+    {
+      "date": "2026.12",
+      "datetime": "2026-12",
       "paper": "MemProbe",
       "venue": "AAAI 2027",
       "kind": "accepted"
@@ -162,6 +170,54 @@ window.PROFILE = {
     }
   ],
   "publications": [
+    {
+      "id": "sgm-cca",
+      "year": 2026,
+      "venue": "International Journal of Molecular Medicine",
+      "venueLabel": "Int. J. Mol. Med.",
+      "category": [
+        "science"
+      ],
+      "title": "SGM-CCA: A Label-Free Novel Cell Cycle Analysis Model for Fluorescence Images Unveils the Dynamic Expression Pattern of PD-L1 Throughout the Cell Cycle",
+      "authors": [
+        "Fengyi Qu",
+        "Xiaobin Hong",
+        "Yifei Wang",
+        "Hexu Wang",
+        "Zhirui Bai",
+        "Siqi Liu",
+        "Zhibo Liu",
+        "Meihan Li",
+        "Dongyang Liu",
+        "Mingxin Zhang",
+        "Xiaozhi Zhang",
+        "Yuchen Sun"
+      ],
+      "equal": [
+        0,
+        1
+      ],
+      "image": "./assets/sgm-cca-framework.png",
+      "dateNote": {
+        "zh": "已录用",
+        "en": "Accepted"
+      },
+      "summary": {
+        "zh": "结合微调的 SAM、GMM 与 MAP，仅使用 DAPI 染色荧光图像标注细胞周期，并揭示食管鳞癌 G1 期细胞中 PD-L1 表达下调。",
+        "en": "Cell-cycle annotation from DAPI-stained fluorescence images using fine-tuned SAM, GMM, and MAP estimation, revealing reduced PD-L1 expression in G1-phase esophageal squamous cell carcinoma cells."
+      },
+      "links": [
+        {
+          "label": "Preview",
+          "url": "./assets/sgm-cca-framework.png"
+        },
+        {
+          "label": "Journal",
+          "url": "https://www.spandidos-publications.com/ijmm"
+        }
+      ],
+      "doi": null
+    },
     {
       "id": "memprobe",
       "year": 2027,

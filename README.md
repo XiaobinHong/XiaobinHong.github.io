@@ -24,7 +24,7 @@ python -m http.server 8765 --bind 127.0.0.1 --directory dist
 
 论文插图来自作者提供的材料或正式论文，保留原图内容；PDF 按正式论文页面、DOI 或 arXiv 链接提供。
 
-精选论文优先展示近期及已录用成果，目前为 14 篇，其中 MemProbe 已录用至 AAAI 2027，GLAS 已在线发表于 Information Sciences（2026 年 11 月 21 日，正式卷期为 2027 年第 767 卷，文章号 124484）。11 篇展示原论文 framework 或机制总览图；没有可用原图的论文使用文字条目。MemProbe 暂用匿名投稿版的架构图预览，作者信息与正式论文链接待后续补全，完整投稿 PDF 未放入发布目录。News 分别记录录用和正式发表进展，完整论文列表链接到 Google Scholar。
+精选论文优先展示近期及已录用成果，目前为 15 篇，其中 SGM-CCA 已录用至 International Journal of Molecular Medicine，MemProbe 已录用至 AAAI 2027，GLAS 已在线发表于 Information Sciences（2026 年 11 月 21 日，正式卷期为 2027 年第 767 卷，文章号 124484）。12 篇展示原论文 framework 或机制总览图；没有可用原图的论文使用文字条目。MemProbe 暂用匿名投稿版的架构图预览，作者信息与正式论文链接待后续补全，完整投稿 PDF 未放入发布目录。SGM-CCA 按作者提供的标题、摘要、框架图和作者信息展示，Fengyi Qu 与 Xiaobin Hong 标记为共同第一作者；暂提供框架图预览和期刊主页链接，正式论文链接待上线后补全。News 分别记录录用和正式发表进展，完整论文列表链接到 Google Scholar。
 
 ## 发布到 GitHub Pages
 
