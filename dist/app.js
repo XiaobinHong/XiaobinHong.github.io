@@ -63,7 +63,7 @@
     document.getElementById("news").innerHTML = heading("news", "news") + `<ul class="news-list">${p.news.map(item => {
       const paperName = language === "zh" ? item.paper.replace(" and ", " 与 ") : item.paper;
       const paper = item.url ? `<a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${esc(paperName)}</a>` : esc(paperName);
-      const venue = `<strong>${esc(item.venue)}</strong>`;
+      const venue = `<strong>${esc(item.venue)}</strong>${item.venueNote ? ` ${esc(localized(item.venueNote))}` : ""}`;
       const kind = item.kind || "accepted";
       const verb = kind === "accepted" ? "was accepted to" : `${item.plural ? "were" : "was"} published ${kind === "online" ? "online " : ""}in`;
       const text = language === "zh"

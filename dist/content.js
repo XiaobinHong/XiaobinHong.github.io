@@ -56,7 +56,11 @@ window.PROFILE = {
       "paper": "SGM-CCA",
       "venue": "International Journal of Molecular Medicine",
       "kind": "accepted",
-      "url": "./assets/sgm-cca-framework.png"
+      "url": "./assets/sgm-cca-framework.png",
+      "venueNote": {
+        "zh": "（JCR Q1，IF=8.5）",
+        "en": "(JCR Q1, IF=8.5)"
+      }
     },
     {
       "date": "2026.12",
