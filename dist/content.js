@@ -60,14 +60,20 @@ window.PROFILE = {
       "venueNote": {
         "zh": "（JCR Q1，IF=8.5）",
         "en": "(JCR Q1, IF=8.5)"
-      }
+      },
+      "venueNoteUrl": "https://www.spandidos-publications.com/ijmm"
     },
     {
       "date": "2026.12",
       "datetime": "2026-12",
       "paper": "MemProbe",
       "venue": "AAAI 2027",
-      "kind": "accepted"
+      "kind": "accepted",
+      "venueNote": {
+        "zh": "（CCF A）",
+        "en": "(CCF A)"
+      },
+      "venueNoteUrl": "https://ying-zhang.cn/misc/2026-ccf-list.pdf#page=57"
     },
     {
       "date": "2026.11",
@@ -75,7 +81,12 @@ window.PROFILE = {
       "paper": "GLAS",
       "venue": "Information Sciences",
       "kind": "online",
-      "url": "https://doi.org/10.1016/j.ins.2026.124484"
+      "url": "https://doi.org/10.1016/j.ins.2026.124484",
+      "venueNote": {
+        "zh": "（JCR Q1，IF=6.0）",
+        "en": "(JCR Q1, IF=6.0)"
+      },
+      "venueNoteUrl": "https://www.iit.comillas.edu/publicacion/info_revista/en/661/information-sciences"
     },
     {
       "date": "2026.10",
@@ -83,7 +94,12 @@ window.PROFILE = {
       "paper": "MemPoison",
       "venue": "NeurIPS 2026",
       "kind": "accepted",
-      "url": "https://arxiv.org/abs/2607.14651"
+      "url": "https://arxiv.org/abs/2607.14651",
+      "venueNote": {
+        "zh": "（CCF A）",
+        "en": "(CCF A)"
+      },
+      "venueNoteUrl": "https://ying-zhang.cn/misc/2026-ccf-list.pdf#page=57"
     },
     {
       "date": "2026.09",
@@ -91,7 +107,12 @@ window.PROFILE = {
       "paper": "DEFT",
       "venue": "Pattern Recognition",
       "kind": "online",
-      "url": "https://doi.org/10.1016/j.patcog.2026.115039"
+      "url": "https://doi.org/10.1016/j.patcog.2026.115039",
+      "venueNote": {
+        "zh": "（JCR Q1，IF=9.1）",
+        "en": "(JCR Q1, IF=9.1)"
+      },
+      "venueNoteUrl": "https://www.iit.comillas.edu/publicacion/info_revista/es/949/pattern-recognition"
     },
     {
       "date": "2026.04",
@@ -99,7 +120,12 @@ window.PROFILE = {
       "paper": "EcoTune",
       "venue": "WWW 2026",
       "kind": "published",
-      "url": "https://doi.org/10.1145/3774904.3792264"
+      "url": "https://doi.org/10.1145/3774904.3792264",
+      "venueNote": {
+        "zh": "（CCF A）",
+        "en": "(CCF A)"
+      },
+      "venueNoteUrl": "https://ying-zhang.cn/misc/2026-ccf-list.pdf#page=70"
     },
     {
       "date": "2026.03",
@@ -107,7 +133,12 @@ window.PROFILE = {
       "paper": "DiP and L-MAP",
       "venue": "AAAI 2026",
       "kind": "published",
-      "plural": true
+      "plural": true,
+      "venueNote": {
+        "zh": "（CCF A）",
+        "en": "(CCF A)"
+      },
+      "venueNoteUrl": "https://ying-zhang.cn/misc/2026-ccf-list.pdf#page=57"
     },
     {
       "date": "2026.02",
@@ -115,7 +146,12 @@ window.PROFILE = {
       "paper": "WQ4TS",
       "venue": "ACM TKDD",
       "kind": "published",
-      "url": "https://doi.org/10.1145/3788674"
+      "url": "https://doi.org/10.1145/3788674",
+      "venueNote": {
+        "zh": "（JCR Q1，IF=6.9）",
+        "en": "(JCR Q1, IF=6.9)"
+      },
+      "venueNoteUrl": "https://akaturk.com/journals/5800173377?lang=en"
     },
     {
       "date": "2025.04",
@@ -123,7 +159,12 @@ window.PROFILE = {
       "paper": "AMEND",
       "venue": "IJCAI 2025",
       "kind": "accepted",
-      "url": "https://www.ijcai.org/proceedings/2025/323"
+      "url": "https://www.ijcai.org/proceedings/2025/323",
+      "venueNote": {
+        "zh": "（CCF B，2026 版）",
+        "en": "(CCF B, 2026 edition)"
+      },
+      "venueNoteUrl": "https://ying-zhang.cn/misc/2026-ccf-list.pdf#page=58"
     }
   ],
   "research": [
@@ -864,5 +905,9 @@ window.PROFILE = {
         "en": "Jiangsu Computer Society"
       }
     }
-  ]
+  ],
+  "newsMetricsNote": {
+    "zh": "期刊指标采用 2025 年 JIF（2026 年发布）；会议等级采用 CCF 2026 版目录。点击标注可查看来源。",
+    "en": "Journal metrics: 2025 JIF (released in 2026). Conference tiers: CCF 2026. Click an annotation for its source."
+  }
 };

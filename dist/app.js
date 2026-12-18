@@ -63,14 +63,16 @@
     document.getElementById("news").innerHTML = heading("news", "news") + `<ul class="news-list">${p.news.map(item => {
       const paperName = language === "zh" ? item.paper.replace(" and ", " 与 ") : item.paper;
       const paper = item.url ? `<a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${esc(paperName)}</a>` : esc(paperName);
-      const venue = `<strong>${esc(item.venue)}</strong>${item.venueNote ? ` ${esc(localized(item.venueNote))}` : ""}`;
+      const note = item.venueNote ? esc(localized(item.venueNote)) : "";
+      const noteMarkup = item.venueNoteUrl ? `<a href="${esc(item.venueNoteUrl)}" target="_blank" rel="noopener noreferrer">${note}</a>` : note;
+      const venue = `<strong>${esc(item.venue)}</strong>${note ? ` ${noteMarkup}` : ""}`;
       const kind = item.kind || "accepted";
       const verb = kind === "accepted" ? "was accepted to" : `${item.plural ? "were" : "was"} published ${kind === "online" ? "online " : ""}in`;
       const text = language === "zh"
         ? `论文 <strong>${paper}</strong> ${kind === "accepted" ? `被 ${venue} 录用` : `${kind === "online" ? "在线" : ""}发表于 ${venue}`}。`
         : `Our ${item.plural ? "papers" : "paper"} <strong>${paper}</strong> ${verb} ${venue}.`;
       return `<li><time datetime="${esc(item.datetime)}">${esc(item.date)}</time>: 🎉 ${text}</li>`;
-    }).join("")}</ul>`;
+    }).join("")}</ul>${p.newsMetricsNote ? `<p class="section-description">${esc(localized(p.newsMetricsNote))}</p>` : ""}`;
     document.getElementById("publications").innerHTML = heading("publications", "selected") + `<p class="section-description">${t("selectionNote").replace("Google Scholar", link(p.links[0].url, "Google Scholar"))}</p><div class="publication-toolbar"><div class="filters" role="group" aria-label="${t("filter")}">${["all", "graph", "temporal", "llm", "multimodal", "science"].map((filter) => `<button class="filter" type="button" data-filter="${filter}" aria-pressed="${filter === category}">${t(filter)}</button>`).join("")}</div><span id="publication-count" aria-live="polite"></span></div><p class="equal-note">${t("equal")}</p><div id="publication-list" aria-label="${t("list")}"></div><button type="button" class="show-all" id="show-all" aria-controls="publication-list" aria-expanded="${expanded}"></button>`;
     document.getElementById("experience").innerHTML = heading("experience", "experience", "experienceSub") + `<div class="project-list">${p.projects.map((project) => `<article class="project"><h3>${esc(localized(project.title))}</h3><p>${esc(localized(project.text))}</p>${tags(project.tags)}</article>`).join("")}</div>`;
     document.getElementById("education").innerHTML = heading("education", "education", "educationSub") + `<div class="education-list">${p.education.map((item) => `<article class="education-item"><p class="education-dates">${esc(item.dates)}</p><div><h3>${esc(localized(item.school))}</h3><p>${esc(localized(item.degree))}</p><p class="education-detail">${esc(localized(item.detail))}</p></div></article>`).join("")}</div>`;

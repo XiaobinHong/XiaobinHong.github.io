@@ -26,6 +26,8 @@ python -m http.server 8765 --bind 127.0.0.1 --directory dist
 
 精选论文优先展示近期及已录用成果，目前为 15 篇，其中 SGM-CCA 已录用至 International Journal of Molecular Medicine，MemProbe 已录用至 AAAI 2027，GLAS 已在线发表于 Information Sciences（2026 年 11 月 21 日，正式卷期为 2027 年第 767 卷，文章号 124484）。12 篇展示原论文 framework 或机制总览图；没有可用原图的论文使用文字条目。MemProbe 暂用匿名投稿版的架构图预览，作者信息与正式论文链接待后续补全，完整投稿 PDF 未放入发布目录。SGM-CCA 按作者提供的标题、摘要、框架图和作者信息展示，Fengyi Qu 与 Xiaobin Hong 标记为共同第一作者；暂提供框架图预览和期刊主页链接，正式论文链接待上线后补全。News 分别记录录用和正式发表进展，完整论文列表链接到 Google Scholar。
 
+News 的期刊分区与影响因子统一采用 2025 年 JIF（2026 年发布）：IJMM Q1 / 8.5、Information Sciences Q1 / 6.0、Pattern Recognition Q1 / 9.1、ACM TKDD Q1 / 6.9。会议等级统一采用 CCF 2026 年第七版目录：AAAI、NeurIPS、WWW 为 A 类，IJCAI 为 B 类；IJCAI 条目注明目录版本。网页中的指标标注可点击查看来源。
+
 ## 发布到 GitHub Pages
 
 当前账号是 `XiaobinHong`，用户主页仓库应命名为 `XiaobinHong.github.io`。
